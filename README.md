@@ -1,2 +1,2 @@
 # project1
-todo list project
+todo list and age calculator project
